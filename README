@@ -1,0 +1,79 @@
+# Node.js Express Demo
+
+A small Express.js web application that demonstrates environment configuration, HTTP routes, HTML form handling, and query parameter processing.
+
+## Features
+
+- Starts an HTTP server with Express
+- Loads the server port from a `.env` file
+- Provides a welcome endpoint
+- Displays an HTML form for collecting a name and number
+- Processes submitted form values and returns a personalized response
+- Includes development mode with automatic server restarts through Nodemon
+
+## Routes
+
+| Method | Route | Description |
+| --- | --- | --- |
+| `GET` | `/logo` | Returns a welcome message |
+| `GET` | `/page2` | Displays the HTML form in `index.html` |
+| `GET` | `/process` | Reads `txt1` and `txt2` query parameters and returns a personalized message |
+
+### Example
+
+Open:
+
+```text
+http://localhost:4000/page2
+```
+
+Enter a name and number, then submit the form to call:
+
+```text
+http://localhost:4000/process?txt1=Ayub&txt2=123
+```
+
+## Technologies
+
+- Node.js
+- Express.js
+- dotenv
+- Nodemon
+- HTML
+
+## Prerequisites
+
+- Node.js
+- npm
+
+## Installation
+
+```bash
+npm install
+```
+
+## Configuration
+
+Create a `.env` file in the project root and set the port:
+
+```env
+PORT=4000
+```
+
+The server uses port `4000` if `PORT` is not provided.
+
+## Running the Project
+
+Start the server:
+
+```bash
+npm start
+```
+
+Start in development mode:
+
+```bash
+npm run dev
+```
+
+The application will be available at `http://localhost:4000`.
