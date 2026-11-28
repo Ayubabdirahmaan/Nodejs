@@ -2,7 +2,7 @@ const express = require('express')
 const app =  express()
 
 app.get('/logo', (req,res) => {
-    res.send('Hello world welcome')
+    res.send('Hello world welcome!')
 })
 
 app.listen(4000,()=> {
