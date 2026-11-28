@@ -1,7 +1,8 @@
-const express = require('express')
+import express  from 'express'
 const app = express()
-const path = require('path')
-const dotenv = require('dotenv').config()
+import path from 'path'
+import dotenv from 'dotenv'
+dotenv.config()
 const Port = process.env.PORT || 4000
 app.get('/logo', (req, res) => {
     res.send('Hello world welcome!')
