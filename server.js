@@ -5,7 +5,9 @@ app.get('/logo', (req,res) => {
     res.send('Hello world welcome')
 })
 
-app.listen(4000)
+app.listen(4000,()=> {
+    console.log('Server is Running Port 400')
+})
 
 
 
