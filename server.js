@@ -12,7 +12,7 @@ app.get('/page2', (req, res) => {
 app.get('/process', (req, res) => {
     name = req.query.txt1;
     tell = req.query.txt2
-    if (name === "" && tell === "")
+    if (!name && !tell)
         res.send('Please Enter Name or Tell')
     else
         res.send(`Hello Guest: ${name} This is Your Number ${tell}`)
