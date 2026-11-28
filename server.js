@@ -1,6 +1,9 @@
 const express = require('express')
 const app =  express()
 const path = require('path')
+const dotenv = require('dotenv').config()
+
+const Port = process.env.PORT || 4000
 
 app.get('/logo', (req,res) => {
     res.send('Hello world welcome!')
@@ -17,8 +20,8 @@ app.get('/process', (req,res) => {
         res.send(`Hello Guest: ${name} This is Your Number ${tell}`)
 })
 
-app.listen(4000,()=> {
-    console.log('Server is Running Port 400')
+app.listen(Port,()=> {
+    console.log(`Server is Running Port  ${Port}`)
 })
 
 
