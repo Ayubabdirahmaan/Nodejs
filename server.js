@@ -10,6 +10,9 @@ app.get('/logo', (req, res) => {
 app.get('/page2', (req, res) => {
     res.sendFile(path.join(__dirname, ("index.html")))
 })
+app.get('/test', (req,res) => {
+    res.send('Yes you can do man!')
+})
 app.get('/process', (req, res) => {
     name = req.query.txt1;
     tell = req.query.txt2
@@ -18,10 +21,6 @@ app.get('/process', (req, res) => {
     else
         res.send(`Hello Guest: ${name} This is Your Number ${tell}`)
 })
-
-
-
-
 app.listen(Port, () => {
     console.log(`Server is Running Port  ${Port}`)
 })
