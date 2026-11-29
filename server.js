@@ -11,7 +11,7 @@ app.get('/page2', (req, res) => {
     res.sendFile(path.join(__dirname, ("index.html")))
 })
 app.get('/test', (req,res) => {
-    res.send('Yes you can do man!')
+    res.send('Yes you can do man welocme!')
 })
 app.get('/process', (req, res) => {
     name = req.query.txt1;
