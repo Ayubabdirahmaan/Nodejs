@@ -7,6 +7,9 @@ const Port = process.env.PORT || 4000
 app.get('/logo', (req, res) => {
     res.send('Hello world welcome!')
 })
+app.get('/most', (req,res) => {
+    res.send('Home is Good!')
+})
 app.get('/page2', (req, res) => {
     res.sendFile(path.join(__dirname, ("index.html")))
 })
