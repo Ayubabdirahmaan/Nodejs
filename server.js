@@ -19,7 +19,7 @@ app.get('/process', (req, res) => {
     if (!name && !tell)
         res.send('Please Enter Name or Tell')
     else
-        res.send(`Hello Guest: ${name} This is Your Number ${tell}`)
+        res.send(`Hello Sir: ${name} This is Your Number ${tell}`)
 })
 app.listen(Port, () => {
     console.log(`Server is Running Port  ${Port}`)
